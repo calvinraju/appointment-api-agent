@@ -1,0 +1,46 @@
+{
+  "services": [
+    {
+      "service_id": "consultation",
+      "name": "Initial Consultation",
+      "duration_minutes": 30,
+      "buffer_minutes": 10,
+      "description": "30-minute consultation to discuss your needs",
+      "active": true,
+      "staff_ids": ["staff-1", "staff-2"],
+      "price": 75.00
+    },
+    {
+      "service_id": "standard",
+      "name": "Standard Service",
+      "duration_minutes": 60,
+      "buffer_minutes": 15,
+      "description": "Standard 60-minute appointment",
+      "active": true,
+      "staff_ids": ["staff-1", "staff-2", "staff-3"],
+      "price": 150.00
+    },
+    {
+      "service_id": "extended",
+      "name": "Extended Session",
+      "duration_minutes": 120,
+      "buffer_minutes": 20,
+      "description": "Extended 2-hour session for complex needs",
+      "active": true,
+      "staff_ids": ["staff-1"],
+      "price": 300.00
+    },
+    {
+      "service_id": "followup",
+      "name": "Follow-up Appointment",
+      "duration_minutes": 30,
+      "buffer_minutes": 5,
+      "description": "Follow-up visit",
+      "active": true,
+      "staff_ids": ["staff-1", "staff-2", "staff-3"],
+      "price": 50.00
+    }
+  ]
+}
+
+

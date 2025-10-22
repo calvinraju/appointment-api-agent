@@ -1,0 +1,148 @@
+{
+  "botName": "BizSchedulerBot",
+  "description": "AI assistant for appointment scheduling",
+  "locale": "en_US",
+  "voiceId": "Joanna",
+  "nluConfidenceThreshold": 0.4,
+  "idleSessionTTL": 300,
+  "intents": [
+    {
+      "intentName": "BookAppointment",
+      "description": "Book a new appointment",
+      "sampleUtterances": [
+        "I'd like to schedule an appointment",
+        "I need to book an appointment",
+        "Can I make an appointment",
+        "Book an appointment",
+        "Schedule a {ServiceType}",
+        "I want to come in for a {ServiceType}",
+        "Do you have any openings",
+        "Can I get an appointment"
+      ],
+      "slots": [
+        {
+          "slotName": "ServiceType",
+          "slotType": "AMAZON.AlphaNumeric",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "What type of service would you like?",
+          "sampleUtterances": [
+            "I need a {ServiceType}",
+            "I want {ServiceType}"
+          ]
+        },
+        {
+          "slotName": "Date",
+          "slotType": "AMAZON.Date",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "What date would you prefer?",
+          "sampleUtterances": [
+            "on {Date}",
+            "{Date}",
+            "next {Date}"
+          ]
+        },
+        {
+          "slotName": "TimeOfDay",
+          "slotType": "AMAZON.AlphaNumeric",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "What time works best for you?",
+          "sampleUtterances": [
+            "at {TimeOfDay}",
+            "in the {TimeOfDay}",
+            "{TimeOfDay}"
+          ]
+        },
+        {
+          "slotName": "CustomerName",
+          "slotType": "AMAZON.FirstName",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "May I have your name please?",
+          "sampleUtterances": [
+            "My name is {CustomerName}",
+            "{CustomerName}",
+            "I'm {CustomerName}"
+          ]
+        },
+        {
+          "slotName": "PhoneNumber",
+          "slotType": "AMAZON.PhoneNumber",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "What phone number should I use for your appointment?",
+          "sampleUtterances": [
+            "{PhoneNumber}",
+            "My number is {PhoneNumber}"
+          ]
+        }
+      ],
+      "fulfillmentLambda": "BookAppointment",
+      "closingResponse": "Your appointment has been scheduled. Have a great day!"
+    },
+    {
+      "intentName": "CancelOrRescheduleAppointment",
+      "description": "Cancel or reschedule an existing appointment",
+      "sampleUtterances": [
+        "I need to cancel my appointment",
+        "I want to reschedule",
+        "Can I change my appointment",
+        "I can't make it",
+        "I need to cancel",
+        "Change my appointment"
+      ],
+      "slots": [
+        {
+          "slotName": "PhoneNumber",
+          "slotType": "AMAZON.PhoneNumber",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "What phone number is the appointment under?"
+        },
+        {
+          "slotName": "ConfirmationCode",
+          "slotType": "AMAZON.AlphaNumeric",
+          "slotConstraint": "Optional",
+          "valueElicitationPrompt": "What's your confirmation code?"
+        },
+        {
+          "slotName": "Action",
+          "slotType": "AMAZON.AlphaNumeric",
+          "slotConstraint": "Required",
+          "valueElicitationPrompt": "Would you like to cancel or reschedule?"
+        }
+      ],
+      "fulfillmentLambda": "CancelOrRescheduleAppointment"
+    },
+    {
+      "intentName": "FAQ",
+      "description": "Answer frequently asked questions",
+      "sampleUtterances": [
+        "What are your hours",
+        "When are you open",
+        "How much does it cost",
+        "What's your pricing",
+        "Where are you located",
+        "Do you have parking",
+        "What should I bring",
+        "What's your cancellation policy",
+        "Do you accept insurance",
+        "I have a question"
+      ],
+      "fulfillmentLambda": "FAQRAG"
+    },
+    {
+      "intentName": "HumanHandoff",
+      "description": "Transfer to a human agent",
+      "sampleUtterances": [
+        "I want to speak to a person",
+        "Talk to a human",
+        "Connect me to someone",
+        "I need help",
+        "Transfer me"
+      ]
+    }
+  ],
+  "clarificationPrompt": "I'm sorry, I didn't understand that. Could you please rephrase?",
+  "abortStatement": "I'm having trouble understanding. Let me connect you with someone who can help.",
+  "enableBargein": true,
+  "enableInterruptions": true
+}
+
+

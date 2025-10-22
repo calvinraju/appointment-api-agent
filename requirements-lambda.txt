@@ -1,0 +1,6 @@
+# Lambda Runtime Dependencies (Python 3.12)
+# Keep minimal for cold start performance
+boto3>=1.28.0
+pydantic>=2.5.0
+
+

@@ -1,0 +1,62 @@
+{
+  "timezone": "America/New_York",
+  "hours": [
+    {
+      "day_of_week": 0,
+      "open_time": "09:00",
+      "close_time": "17:00",
+      "breaks": [
+        {
+          "start": "12:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
+      "day_of_week": 1,
+      "open_time": "09:00",
+      "close_time": "17:00",
+      "breaks": [
+        {
+          "start": "12:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
+      "day_of_week": 2,
+      "open_time": "09:00",
+      "close_time": "17:00",
+      "breaks": [
+        {
+          "start": "12:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
+      "day_of_week": 3,
+      "open_time": "09:00",
+      "close_time": "17:00",
+      "breaks": [
+        {
+          "start": "12:00",
+          "end": "13:00"
+        }
+      ]
+    },
+    {
+      "day_of_week": 4,
+      "open_time": "09:00",
+      "close_time": "18:00",
+      "breaks": [
+        {
+          "start": "12:00",
+          "end": "13:00"
+        }
+      ]
+    }
+  ]
+}
+
+

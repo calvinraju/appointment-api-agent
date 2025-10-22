@@ -1,0 +1,1 @@
+"""Send reminder Lambda function."""

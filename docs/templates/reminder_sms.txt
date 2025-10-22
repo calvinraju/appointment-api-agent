@@ -1,0 +1,3 @@
+Hi {name}, this is a reminder that your {service} is in {timeframe} on {formatted_time}. Confirmation code: {code}. Reply CANCEL to cancel.
+
+
